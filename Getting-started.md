@@ -24,6 +24,13 @@ This section is for writing new tasks and viewing code of existing tasks.
 
 ![code_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/code_section.PNG)
 
+Editing code
+------------
+
+The UI provides a primitive editor to edit code. However, as the code grows more complex, we can use a custom editor to edit the code. Simply click on the custom editor button ![custom_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/custom_editor.PNG) to open the default editor depending on the language file extension. For Java, the extension is .java, for Python the extension is .py, and for C# the extension is .cs.
+
+Once you've finished editing, use the reload button ![reload_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/reload_editor.PNG) to reload the text into the browser.
+
 Task section
 ------------
 
@@ -49,13 +56,6 @@ There are the following options when replaying the recorded task:
 2. Add delay between replays.
 3. Speed up replays (entering a number smaller than 1 means slow down).
 4. Only record mouse clicks (i.e. ignore mouse movement). This is useful when recording long actions in which mouse movements are not used most of the time.
-
-Editing code
-============
-
-The UI provides a primitive editor to edit code. However, as the code grows more complex, we can use a custom editor to edit the code. Simply click on the custom editor button ![custom_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/custom_editor.PNG) to open the default editor depending on the language file extension. For Java, the extension is .java, for Python the extension is .py, and for C# the extension is .cs.
-
-Once you've finished editing, use the reload button ![reload_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/reload_editor.PNG) to reload the text into the browser.
 
 Creating and managing tasks
 ===========================
