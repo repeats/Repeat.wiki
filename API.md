@@ -27,9 +27,9 @@ The key stroke that invokes the task will be available via KeyChain ```kc``` var
 Shared variables
 ================
 
-This exposes everything in [SharedVariables](https://github.com/repeats/Repeat/blob/master/src/core/userDefinedTask/SharedVariables.java).
+This exposes everything in [SharedVariables class](https://github.com/repeats/Repeat/blob/master/src/core/userDefinedTask/SharedVariables.java).
 
-See [[Shared variables|Shared-variables]] for more details.
+See [[Shared variables wiki|Shared-variables]] for more details.
 
 MouseCore
 =========
