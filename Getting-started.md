@@ -9,7 +9,7 @@ The UI
 
 Once launch, the program will host a local web server at [port 65401](http://localhost:65401). Note that this server is only hosted locally and is not visible to other machines in the same network.
 
-**Consider using [port forwarding](https://en.wikipedia.org/wiki/Port_forwarding) to make this server accessible from another machine**. Simplest port forwarding method is to use [SSH](https://www.ssh.com/ssh/tunneling/example).
+**To make this server accessible from another machine, consider using [port forwarding](https://en.wikipedia.org/wiki/Port_forwarding)**. Simplest port forwarding method is to use [SSH](https://www.ssh.com/ssh/tunneling/example).
 
 Note that the program will also launch a tray icon like below
 
