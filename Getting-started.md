@@ -13,6 +13,29 @@ Note that the program will also launch a tray icon like below
 
 ![tray_icon](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/tray_icon.PNG)
 
+On the program home page, there are three main sections:
+
+Code section
+------------
+
+This section is for writing new tasks and viewing code of existing tasks.
+
+![code_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/code_section.PNG)
+
+Task section
+------------
+
+This section is for managing existing tasks and quickly view their assigned activation hotkeys.
+
+![task_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/task_section.PNG)
+
+Log section
+------------
+
+This section is for viewing log messages. This includes info and error messages. Most error messages are shown in this section.
+
+![log_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/log_section.PNG)
+
 Record & Replay
 ===============
 
