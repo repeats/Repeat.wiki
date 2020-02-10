@@ -16,7 +16,7 @@ if (kc.get(1).k()) == VK_B) {
 }
 ```
 
-The complete KeyStroke API can be found [here](https://github.com/repeats/Repeat/blob/master/src/core/keyChain/KeyStroke.java). The two most important methods are ```k()``` which returns the key being pressed, and ```m()``` which returns the key modifier (either left or right for certain keys like Ctrl or Shift).
+The complete KeyStroke class can be found [here](https://github.com/repeats/Repeat/blob/master/src/core/keyChain/KeyStroke.java). The two most important methods are ```k()``` which returns the key being pressed, and ```m()``` which returns the key modifier (either left or right for certain keys like Ctrl or Shift).
 
 MouseCore
 =========
