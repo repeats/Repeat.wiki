@@ -108,7 +108,7 @@ Task Groups
 
 Task groups make it easier to manage tasks when there are too many of them. All tasks in a task group can be enabled/disabled together, making it easy to manage. We can quickly switch between task groups using the drop-down on the main page.
 
-![task_group](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/task_group.PNG)
+![task_groups](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/task_groups.PNG)
 
 Clicking on the task group button (on the left of the drop down) will bring us to the task group page, in which we can rename, enable/disable, add/delete, or rearrange groups.
 
