@@ -63,6 +63,8 @@ Task can be created by first compiling ![compile_task](https://raw.githubusercon
 
 Once a task has been added to the task section of the main page, it can be renamed by clicking the "Name" column of the task row. The task can also be enabled/disabled by clicking the "Enabled" column of the task row.
 
+A task can be invoked directly by selecting the run button ![run_task_button](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/run_task_button.PNG). The popup will ask for run details (e.g. run for how many times, with how much delay between runs, ...)
+
 Finally, the task activation can be configured by clicking the "Activation" column of the task row. See the [Task Activation](#task_activation) section for more details.
 ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/activation_column.PNG)
 
