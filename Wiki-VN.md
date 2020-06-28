@@ -1,7 +1,6 @@
 Getting Started
 ===============
 
-This is a guide (not comprehensive) for most basic features of Repeat.
 Đây là trang hướng dẫn (không bao gồm các tiểu tiết) cho những tính năng cơ bản nhất của Repeat.
 
 Giao diện
