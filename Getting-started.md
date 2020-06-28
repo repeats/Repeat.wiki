@@ -20,7 +20,7 @@ On the program home page, there are three main sections:
 Code section
 ------------
 
-This section is for writing new tasks and viewing code of existing tasks. The default coding language is "manual". With this code language, the task will be built out of the UI provided:
+This section is for writing new tasks and viewing code of existing tasks. For more information about different coding languages that Repeat supports, see the [[languages|Coding languages]] page. The default coding language is "manual". With this code language, the task will be built out of the UI provided:
 
 ![code_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/code_manually_build_section.PNG)
 
@@ -30,7 +30,7 @@ If the coding language is something else, there will be a simple text editor sec
 
 ### Editing code
 
-The default coding language is "manual", which is a simple UI driven way to construct simple tasks that don't involve too much logic. If more complex logic/operation is required for the task, see [[Coding languages|Coding languages]] page for how to switch between languages.
+The default coding language is "manual", which is a simple UI driven way to construct simple tasks that don't involve too much logic. If more complex logic/operation is required for the task, see [[languages|Coding languages]] page for how to switch between languages.
 
 The UI provides a primitive editor to edit code. However, as the code grows more complex, we can use a custom editor to edit the code. Simply click on the custom editor button ![custom_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/custom_editor.PNG) to open the default editor depending on the language file extension. For Java, the extension is .java, for Python the extension is .py, and for C# the extension is .cs.
 
@@ -106,6 +106,8 @@ Shared variables are variables maintained in the global space. All tasks can rea
 This is particularly useful for some common scenarios:
 1. One task can invoke another (i.e. by having one task set a variable and configure another task to be invoked on the same variable).
 2. An external process can invoke the task without any keyboard or mouse input. Since Repeat binary also acts as a CLI, we can use this to set the value of a shared variable to invoke a task. This can happen in the background, or happen as a network event not triggered by keyboard/mouse.
+
+For more information about usage of shared variables, see [[Shared variables|Shared-variables]] page.
 
 Phrase
 ------
