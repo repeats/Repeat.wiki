@@ -1,69 +1,69 @@
-
 Getting Started
 ===============
 
 This is a guide (not comprehensive) for most basic features of Repeat.
+Đây là trang hướng dẫn (không bao gồm các tiểu tiết) cho những tính năng cơ bản nhất của Repeat.
 
-The UI
-======
+Giao diện
+=========
 
-Once launch, the program will host a local web server at [port 65401](http://localhost:65401). Note that this server is only hosted locally and is not visible to other machines in the same network.
+Khi khởi động, chương trình sẽ host một trang web trên máy tại [port 65401](http://localhost:65401). Lưu ý là trang web này chỉ có thể được truy cập từ chính máy chạy chương trình, và sẽ không truy cập được từ các máy khác trong cùng mạng.
 
-**To make this server accessible from another machine, consider using [port forwarding](https://en.wikipedia.org/wiki/Port_forwarding)**. Simplest port forwarding method is to use [SSH](https://www.ssh.com/ssh/tunneling/example).
+** Để có thể truy cập trang web này từ một máy khác, có thể sử dụng [port forwarding](https://en.wikipedia.org/wiki/Port_forwarding)**. Cách đơn giản nhất để sử dụng port forwarding là thông qua [SSH](https://www.ssh.com/ssh/tunneling/example).
 
-Note that the program will also launch a tray icon like below
+Lưu ý là chương trình sẽ tạo một icon ở góc dưới màn hình như hình dưới
 
 ![tray_icon](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/tray_icon.PNG)
 
-On the program home page, there are three main sections:
+Có 3 phần chính ở trang chủ của chương trình:
 
-Code section
-------------
+Phần code
+---------
 
-This section is for writing new tasks and viewing code of existing tasks. For more information about different coding languages that Repeat supports, see the [[languages|Coding languages]] page. The default coding language is "manual". With this code language, the task will be built out of the UI provided:
+Phần này được dùng để viết các task mới và xem code cho các task hiện hành. Xem thêm về các ngôn ngữ lập trình có thể dùng trong Repeat tại trang [[languages|Coding languages]]. Ngôn ngữ lập trình mặc định là "manual". Với ngôn ngữ này, các task mới sẽ được tạo qua giao diện trên trang web như hình sau:
 
 ![code_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/code_manually_build_section.PNG)
 
-If the coding language is something else, there will be a simple text editor section:
+Nếu là một ngôn ngữ lập trình khác thì chương trình sẽ có một phần cửa sổ để viết code với vài tính năng đơn giản:
 
 ![code_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/code_section.PNG)
 
-### Editing code
+### Viết/chỉnh code
 
-The default coding language is "manual", which is a simple UI driven way to construct simple tasks that don't involve too much logic. If more complex logic/operation is required for the task, see [[languages|Coding languages]] page for how to switch between languages.
+Ngôn ngữ lập trình mặc định là "manual". Đây là một cách đơn giản thông qua giao diện web để tạo một task mới mà không cần phải viết code. Nếu như task cần những logic phức tạp hơn, xem thêm trang [[languages|Coding languages]] để đổi qua những ngôn ngữ lập trình khác phù hợp hơn.
 
-The UI provides a primitive editor to edit code. However, as the code grows more complex, we can use a custom editor to edit the code. Simply click on the custom editor button ![custom_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/custom_editor.PNG) to open the default editor depending on the language file extension. For Java, the extension is .java, for Python the extension is .py, and for C# the extension is .cs.
+Giao diện web có một phần cửa sổ nhỏ với vài tính năng cơ bản để viết code. Tuy nhiên, khi code trở nên phức tạp, bạn có thể sử dụng một chương trình viết code khác (tùy chọn). Để chọn chương trình viết code khác, chỉ cần bấm vào nút chỉnh code ![custom_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/custom_editor.PNG) để mở chương trình edit file mặc định tùy vào đuôi file. Với Java file sẽ có đuôi là .java, còn Python là .py, và C# là .cs.
 
-Once you've finished editing, use the reload button ![reload_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/reload_editor.PNG) to reload the text into the browser.
+Khi đã chỉnh code xong, sử dụng nút reload ![reload_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/reload_editor.PNG) để load đoạn code từ file vào trang web.
 
-Task section
-------------
+Phần task
+---------
 
-This section is for managing existing tasks and quickly view their assigned activation hotkeys.
+Phần này được sử dụng để quản lý những task hiện hành và xem các hotkey của các task đó.
 
 ![task_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/task_section.PNG)
 
-Log section
-------------
+Phần log
+--------
 
-This section is for viewing log messages. This includes info and error messages. Most error messages are shown in this section.
+Phần này để xem các dòng log. Phần này có thể có các dòng log về thông tin thêm từ chương trình, hoặc các lỗi (khi viết code). Hầu hết các lỗi sẽ được hiển thị ở phần này.
 
 ![log_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/log_section.PNG)
 
-Record & Replay
-===============
+Ghi lại hoạt động máy tính & phát lại
+=====================================
 
-Mouse and keyboard activities can be recorded via the UI.
+Các hoạt động của bàn phím và chuột có thể được ghi lại qua nút bấm trên giao diện web.
 ![Recording & playback](https://raw.githubusercontent.com/repeats/Repeat/master/demo_record_replay.gif)
 
-There are the following options when replaying the recorded task:
-1. Replay n times.
-2. Add delay between replays.
-3. Speed up replays (entering a number smaller than 1 means slow down).
-4. Only record mouse clicks (i.e. ignore mouse movement). This is useful when recording long actions in which mouse movements are not used most of the time.
+Có những lựa chọn sau để phát lại một task đã được ghi lại:
+1. Phát lại n lần.
+2. Chờ một khoảng thời gian giữa các lần phát lại (trong trường hợp phát lại nhiều lần).
+3. Phát lại với tốc độ tùy chỉnh (nếu tốc độ < 1 sẽ là phát lại với tốc độ chậm và ngược lại là nhanh).
+4. Chỉ ghi lại click chuột (nghĩa là các di chuyển chuột sẽ không được lưu lại). Điều này có thể sẽ cần thiết để lưu lại các hoạt động trong thời gian dài mà các di chuyển chuột không cần thiết khi phát lại.
 
-Creating and managing tasks
-===========================
+Tạo và quản lý task
+===================
 
 Task can be created by first compiling ![compile_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/compile_task.PNG) the source code, then add ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/add_task.PNG) the compiled task to the current task group (see Groups section below).
 
