@@ -1,6 +1,8 @@
 Welcome to the Repeat wiki!
 ===========================
 
+Xem bản tiếng Việt tại [[đây|wiki-vn]].
+
 For the basics, visit [[Getting started|Getting-started]].
 
 For programming API, visit [[API|api]].
