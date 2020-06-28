@@ -20,11 +20,17 @@ On the program home page, there are three main sections:
 Code section
 ------------
 
-This section is for writing new tasks and viewing code of existing tasks.
+This section is for writing new tasks and viewing code of existing tasks. The default coding language is "manual". With this code language, the task will be built out of the UI provided:
+
+![code_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/code_manually_build_section.PNG)
+
+If the coding language is something else, there will be a simple text editor section:
 
 ![code_section](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/code_section.PNG)
 
 ### Editing code
+
+The default coding language is "manual", which is a simple UI driven way to construct simple tasks that don't involve too much logic. If more complex logic/operation is required for the task, see [[Coding languages|Coding languages]] page for how to switch between languages.
 
 The UI provides a primitive editor to edit code. However, as the code grows more complex, we can use a custom editor to edit the code. Simply click on the custom editor button ![custom_editor](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/custom_editor.PNG) to open the default editor depending on the language file extension. For Java, the extension is .java, for Python the extension is .py, and for C# the extension is .cs.
 
