@@ -1,7 +1,7 @@
 Welcome to the Repeat wiki!
 ===========================
 
-Xem bản tiếng Việt tại [[đây|wiki-vn]].
+Xem bản tiếng Việt tại [[đây|Getting-started-vn]].
 
 For the basics, visit [[Getting started|Getting-started]].
 
