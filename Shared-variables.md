@@ -4,7 +4,7 @@ As mentioned in [[Getting started|Getting-started]], shared variables section, s
 By combining with the [[CLI|Command-Line-Interface-(CLI)]], we can pass the execution context (and related data) to the task being invoked by setting the value of the variable just before we invoke the task.
 
 # Shared variable operations
-There are two main operations on shared variables:
+There are three main operations on shared variables:
 
 ## Set value of a variable
 Setting a variable assigns certain value to a shared variable. Shared variables can only store `string` as their values. The new value may be the same as the existing value. This assignment has two side effects:
