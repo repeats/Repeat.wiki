@@ -64,19 +64,19 @@ Có những lựa chọn sau để phát lại một task đã được ghi lạ
 Tạo và quản lý task
 ===================
 
-Task can be created by first compiling ![compile_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/compile_task.PNG) the source code, then add ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/add_task.PNG) the compiled task to the current task group (see Groups section below).
+Để tạo task, sử dụng nút compile ![compile_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/compile_task.PNG) để compile code, thêm task ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/add_task.PNG) vào nhóm hiện tại (xem thêm phần giới thiệu về nhóm ở dưới).
 
-Once a task has been added to the task section of the main page, it can be renamed by clicking the "Name" column of the task row. The task can also be enabled/disabled by clicking the "Enabled" column of the task row.
+Sau khi task đã được thêm vào phần task trên giao diện web, bạn có thể thay đổi tên bằng cách bấm vào cột "Name" của dòng task trong bảng. Task cũng có thể được tắt/bật bằng cách bấm vào cột "Enabled" của dòng task trong bảng.
 
-A task can be invoked directly by selecting the run button ![run_task_button](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/run_task_button.PNG). The popup will ask for run details (e.g. run for how many times, with how much delay between runs, ...)
+Task có thể được gọi trực tiếp bằng cách bấm trực tiếp vào nút chạy task ![run_task_button](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/run_task_button.PNG). Nút này sẽ hiển thị cửa sổ để hỏi thêm về thông tin chạy task (VD: chạy bao nhiêu lần, thời gian chờ giữa các lần chạy, ...)
 
-Finally, the task activation can be configured by clicking the "Activation" column of the task row. See the [Task Activation](#task_activation) section for more details.
-![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/activation_column.PNG)
+Các phương thức để kích hoạt task được điều chỉnh bằng cách bấm vào cột "Activation" của dòng task trong bảng. Xem phần [Task Activation](#task_activation) để biết thêm chi tiết.
+![activation_column](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/activation_column.PNG)
 
-Task activation <a name="task_activation"></a>
-==============================================
+Các phương thức kích hoạt task <a name="task_activation"></a>
+=============================================================
 
-Task activation specifies different ways a task can be invoked. A task may have multiple activation methods. Each activation method has its unique benefit and drawbacks, and can be combined so that different tasks can work together seamlessly.
+Có nhiều phương thức để kích hoạt task, và mỗi task có thể có nhiều phương thức để kích hoạt. Mỗi phương thức kích hoạt có điểm mạnh và bất lợi riêng của nó. Vì vậy, chúng ta cần chọn các phương thức kích hoạt cho các task sao cho các task có thể hoạt động và kết hợp với nhau một cách tốt nhất.
 
 Key chain
 ---------
