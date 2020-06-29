@@ -1,5 +1,5 @@
-Hướng dẫn sử dụng cơ bản
-========================
+Hướng dẫn cơ bản
+================
 
 Đây là trang hướng dẫn (không bao gồm các tiểu tiết) cho những tính năng cơ bản nhất của Repeat.
 
