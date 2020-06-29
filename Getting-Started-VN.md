@@ -64,7 +64,7 @@ Có những lựa chọn sau để phát lại một task đã được ghi lạ
 Tạo và quản lý task
 ===================
 
-Để tạo task, sử dụng nút compile ![compile_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/compile_task.PNG) để compile code, thêm task ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/add_task.PNG) vào nhóm hiện tại (xem thêm phần giới thiệu về nhóm ở dưới).
+Để tạo task, sử dụng nút compile ![compile_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/compile_task.PNG) để compile code, rồi nút thêm task ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/add_task.PNG) vào nhóm hiện tại (xem thêm phần giới thiệu về nhóm ở dưới).
 
 Sau khi task đã được thêm vào phần task trên giao diện web, bạn có thể thay đổi tên bằng cách bấm vào cột "Name" của dòng task trong bảng. Task cũng có thể được tắt/bật bằng cách bấm vào cột "Enabled" của dòng task trong bảng.
 
@@ -91,8 +91,6 @@ Key sequence
 ------------
 
 Key sequence đơn giản là một chuỗi các phím được bấm theo một thứ tự nhất định. Ví dụ, key sequence "A + B + C" sẽ được kích hoạt khi gõ "abc". Key sequence khác với key chain ở chỗ các phím trước không cần phải được nhấn xuống trước khi nhấn phím tiếp theo. Key sequence giống như việc đánh máy bình thường.
-
-Key sequence is simply a sequence of keys pressed in an order. For example, "A + B + C" key sequence would be invoked after typing the string "abc". Key sequence is different from key chain that the previous key(s) do not need to be held down when the next key is pressed for the sequence to be registered.
 
 Global key
 ----------
