@@ -1,5 +1,5 @@
-Getting Started
-===============
+Hướng dẫn sử dụng cơ bản
+========================
 
 Đây là trang hướng dẫn (không bao gồm các tiểu tiết) cho những tính năng cơ bản nhất của Repeat.
 
@@ -70,7 +70,7 @@ Sau khi task đã được thêm vào phần task trên giao diện web, bạn c
 
 Task có thể được gọi trực tiếp bằng cách bấm trực tiếp vào nút chạy task ![run_task_button](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/run_task_button.PNG). Nút này sẽ hiển thị cửa sổ để hỏi thêm về thông tin chạy task (VD: chạy bao nhiêu lần, thời gian chờ giữa các lần chạy, ...)
 
-Các phương thức để kích hoạt task được điều chỉnh bằng cách bấm vào cột "Activation" của dòng task trong bảng. Xem phần [Task Activation](#task_activation) để biết thêm chi tiết.
+Các phương thức để kích hoạt task được điều chỉnh bằng cách bấm vào cột "Activation" của dòng task trong bảng. Xem phần [Các phương thức kích hoạt task](#task_activation) để biết thêm chi tiết.
 ![activation_column](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/activation_column.PNG)
 
 Các phương thức kích hoạt task <a name="task_activation"></a>
@@ -81,50 +81,54 @@ Có nhiều phương thức để kích hoạt task, và mỗi task có thể c�
 Key chain
 ---------
 
-**A good way to think of key chain is similar to how we press Ctrl+Alt+Del.** Take the key chain "A + B + C" as an example. While pressing a key chain A + B + C, all previous keys must be held down before the next key is pressed (e.g. A must be held down when B is pressed, and A and B must be held down when C is pressed) for the key chain to be registered.
+**Một cách đơn giản để hình dung cách hoạt động của key chain là tổ hợp Ctrl+Alt+Del.** VD như key chain "A + B + C", khi nhấn key chain A + B + C, tất cả các phím trước đó phải được nhấn xuống trước khi phím tiếp theo được nhấn (cụ thể là A phải được nhấn xuống trước khi B được nhấn, và cả A và B phải được nhấn trước khi C được nhấn).
 
-A key chain can have one key (i.e. equivalent to a regular key press), or multiple keys. However, most keyboards can only have certain amount of keystrokes be recognized at once. See [Rollover](https://en.wikipedia.org/wiki/Rollover_(key)) for more details.
+Một key chain có thể có 1 phím (tương đương với việc gõ một phím như bình thường), hoặc nhiều phím. Tuy nhiên, nên lưu ý rằng hầu hết các bàn phím thông dụng thường chỉ có khả năng nhận dạng vài phím bấm xuống 1 lần (tức là bàn phím sẽ không nhận diện bấm một lúc 10 phím chẳng hạn). Để biết thêm chi tiết về giới hạn này, xem thêm [Rollover trên Wikipedia](https://en.wikipedia.org/wiki/Rollover_(key)).
 
-For key chain with a lot of keys, considering using key sequence (below) instead.
+Nếu bạn cần một key chain với nhiều phím (VD như 5 - 6 phím), key sequence ở dưới sẽ phù hợp hơn.
 
 Key sequence
 ------------
 
+Key sequence đơn giản là một chuỗi các phím được bấm theo một thứ tự nhất định. Ví dụ, key sequence "A + B + C" sẽ được kích hoạt khi gõ "abc". Key sequence khác với key chain ở chỗ các phím trước không cần phải được nhấn xuống trước khi nhấn phím tiếp theo. Key sequence giống như việc đánh máy bình thường.
+
 Key sequence is simply a sequence of keys pressed in an order. For example, "A + B + C" key sequence would be invoked after typing the string "abc". Key sequence is different from key chain that the previous key(s) do not need to be held down when the next key is pressed for the sequence to be registered.
 
-Global key actions
-------------------
+Global key
+----------
 
-This invokes the task on all keystrokes events from the keyboard. There are "key pressed" and "key released" events to be listened to.
+Global key được kích hoạt từ mọi hoạt động trên bàn phím. Có hai phương thức kích hoạt là "key pressed" (phím nhấn xuống) và "key released" (phím được thả ra).
 
-Shared variable
----------------
 
-Shared variables are variables maintained in the global space. All tasks can read from and write to all shared variables. Assigning a shared variable to task activation means that the task will be invoked when the value of the shared variable is written to (regardless whether the new value is the same as the old value).
+Shared variable (các biến chung)
+--------------------------------
 
-This is particularly useful for some common scenarios:
-1. One task can invoke another (i.e. by having one task set a variable and configure another task to be invoked on the same variable).
-2. An external process can invoke the task without any keyboard or mouse input. Since Repeat binary also acts as a CLI, we can use this to set the value of a shared variable to invoke a task. This can happen in the background, or happen as a network event not triggered by keyboard/mouse.
+Shared variables là các biến chung được sử dụng cho cả chương trình. Tất cả các task đều có thể đọc và sửa đổi dữ liệu của tất cả shared variables. Khi một task có phương thức kích hoạt là một shared variable, task đó sẽ được kích hoạt khi giá trị của shared variable đó được cập nhật (ngay cả khi giá trị được cập nhật bằng với giá trị cũ).
 
-For more information about usage of shared variables, see [[Shared variables|Shared-variables]] page.
+Shared variables đặc biệt hữu dụng trong các trường hợp sau:
+1. Một task có thể kích hoạt một task khác (bằng cách đặt phương thức kích hoạt của một task là shared variable và task còn lại cập nhật giá trị của shared variable đó).
+2. Một chương trình bên ngoài (từ một máy khác, hay từ một chương trình khác Repeat như trình duyệt web) có thể kích hoạt task mà không cần bất kỳ hoạt động từ bàn phím hay chuột. Ngoài việc hoạt động như một chương trình chạy phía sau (trên nền), Repeat còn có thể được sử dụng như là một [CLI](https://en.wikipedia.org/wiki/Command-line_interface) nên bạn có thể tận dụng điều này để cập nhật giá trị của 1 shared variable trong Repeat từ bên ngoài. Việc cập nhật giá trị của shared variables có thể được thực hiện từ các chương trình nền khác, hoặc là thông qua một tín hiệu từ mạng.
+
+Xem thông tin chi tiết về việc sử dụng shared variables tại [[trang này|Shared-variables]].
 
 Phrase
 ------
 
-A phrase is a string when typed will invoke the task. Note that this only applies to type-able strings. This would not work with strings containing empty characters or those that cannot be typed using the keyboard.
+Phrase là một phương thức hoạt động khi chuỗi (string) được nhập vào từ bàn phím. Điều cần chú ý là pharse chỉ hoạt động với các chuỗi có thể được nhập trực tiếp từ bàn phím. Phrase sẽ không hoạt động với các chuỗi có các thành phần không thể nhập được. Ví dụ như các âm tiếng Việt có dấu sẽ không gõ trực tiếp từ bàn phím được. Chuỗi "về" cần được chuyển thành "veef" khi đánh telex và "ve62" khi đánh VNI.
 
 Mouse gesture
 -------------
 
-Mouse gesture contains several predefined gestures that can be recognized to invoke a task. The default key to start recognizing the mouse gesture is CapsLock. Hold down this key and start drawing using the mouse, then release the key to finish the gesture. If the gesture is recognized, the task will be invoked.
+Mouse gesture bao gồm một vài chuyển động chuột được định sẵn để kích hoạt task. Phím mặc định để bắt đầu nhận diện mouse gesture là Capslock. Nhấn và giữ phím này, bắt đầu chuyển động chuột, rồi sau đó thả phím ra. Nếu chuyển động chuột đúng, task sẽ được kích hoạt.
 
-Task Groups
-============
 
-Task groups make it easier to manage tasks when there are too many of them. All tasks in a task group can be enabled/disabled together, making it easy to manage. We can quickly switch between task groups using the drop-down on the main page.
+Nhóm các task
+=============
+
+Nhóm các task được dùng để quản lý một lúc nhiều task. Tất cả các task trong cùng một nhóm có thể được bật/tắt cùng một lúc để tiện quản lý. Bạn có thể chuyển đổi giữa các nhóm task sử dụng menu thả xuống trên giao diện web.
 
 ![task_groups](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/task_groups.PNG)
 
-Clicking on the task group button (on the left of the drop down) will bring us to the task group page, in which we can rename, enable/disable, add/delete, or rearrange groups.
+Bấm vào nút nhóm task (phía bên trái của menu thả xuống) sẽ chuyển tới trang giao diện nhóm task. Ở trang này, bạn có thể sửa đổi tên nhóm, bật/tắt nhóm, thêm/xóa nhóm, hoặc là sắp xếp lại thứ tự các nhóm.
 
-To move tasks between groups, use the change group button ![change_group](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/change_group.PNG).
+Để di chuyển các task giữa các nhóm, sử dụng nút đổi nhóm ![change_group](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/change_group.PNG).
