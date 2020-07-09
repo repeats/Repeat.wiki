@@ -62,8 +62,10 @@ There are the following options when replaying the recorded task:
 3. Speed up replays (entering a number smaller than 1 means slow down).
 4. Only record mouse clicks (i.e. ignore mouse movement). This is useful when recording long actions in which mouse movements are not used most of the time.
 
-Creating and managing tasks
-===========================
+To generate source code out of a recorded action, choose Tools --> Generate source on the top right drop down menu. Once the source code has been generated, you can use the [Creating and managing tasks](#task_creation) section below to save the task.
+
+Creating and managing tasks <a name="task_creation"></a>
+==========================================================
 
 Task can be created by first compiling ![compile_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/compile_task.PNG) the source code, then add ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/add_task.PNG) the compiled task to the current task group (see Groups section below).
 
