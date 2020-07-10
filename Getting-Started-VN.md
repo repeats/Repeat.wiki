@@ -61,8 +61,10 @@ Có những lựa chọn sau để phát lại một task đã được ghi lạ
 3. Phát lại với tốc độ tùy chỉnh (nếu tốc độ < 1 sẽ là phát lại với tốc độ chậm và ngược lại là nhanh).
 4. Chỉ ghi lại click chuột (nghĩa là các di chuyển chuột sẽ không được lưu lại). Điều này có thể sẽ cần thiết để lưu lại các hoạt động trong thời gian dài mà các di chuyển chuột không cần thiết khi phát lại.
 
-Tạo và quản lý task
-===================
+Để lưu lại các hoạt độing sau khi ghi lại, chọn Tools --> Generate source ở menu góc phải trên trong giao diện web. Sau khi code đã được tạo, sử dụng phần [Tạo và quản lý task](#task_creation) ở dưới để lưu task cho những lần sử dụng sau.
+
+Tạo và quản lý task <a name="task_creation"></a>
+================================================
 
 Để tạo task, sử dụng nút compile ![compile_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/compile_task.PNG) để compile code, rồi nút thêm task ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/add_task.PNG) vào nhóm hiện tại (xem thêm phần giới thiệu về nhóm ở dưới).
 
