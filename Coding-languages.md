@@ -40,7 +40,7 @@ Repeat compiles C# code using the same .NET version as the one you have on the s
 ## Enable support for C# native module
 To enable support for C#, follow these steps:
 1. Select Tools --> Native modules... from the top right drop down menu. This will redirect you to a separate page to manage IPC modules.
-4. Choose C# IPC Client row from the table, then click on the "play" button to start the Python native module.
+4. Choose C# IPC Client row from the table, then click on the "play" button to start the C# native module.
 
 ![ipc_csharp](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/ipc_csharp.PNG)
 
