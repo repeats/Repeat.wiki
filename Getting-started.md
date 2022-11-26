@@ -83,6 +83,15 @@ Task activation <a name="task_activation"></a>
 
 Task activation specifies different ways a task can be invoked. A task may have multiple activation methods. Each activation method has its unique benefit and drawbacks, and can be combined so that different tasks can work together seamlessly.
 
+Preconditions
+-------------
+Preconditions describe the necessary conditions for a task to start. Preconditions are always checked first, and if the conditions aren't met, the task won't be run (regardless of whether other task activations are firing).
+
+This is very useful when you only want a task to run on a specific window/application.
+
+To know the exact name of the active window and processes (or application in Mac), use this button ![task_expand_shrink](https://raw.githubusercontent.com/repeats/Repeat/master/wiki//log_active_window_toggle.PNG). Once you've clicked the button, the active window name and active process name will be logged. You can then copy these names to set the precondition section. Note that not all characters are printable on the web page, so if you have special characters in your window name a simple copy paste may not work.
+
+
 Key chain
 ---------
 
