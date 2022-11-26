@@ -75,6 +75,8 @@ Task có thể được gọi trực tiếp bằng cách bấm trực tiếp và
 Các phương thức để kích hoạt task được điều chỉnh bằng cách bấm vào cột "Activation" của dòng task trong bảng. Xem phần [Các phương thức kích hoạt task](#task_activation) để biết thêm chi tiết.
 ![activation_column](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/activation_column.PNG)
 
+Nếu cần thêm khoảng trống để xem danh sách các task (trường hợp có nhiều task), sử dụng nút "expand/shrink" ![task_expand_shrink](https://raw.githubusercontent.com/repeats/Repeat/master/wiki//task_section_expand_shrink.PNG).
+
 Các phương thức kích hoạt task <a name="task_activation"></a>
 =============================================================
 
