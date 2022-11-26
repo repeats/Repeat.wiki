@@ -89,7 +89,7 @@ Preconditions describe the necessary conditions for a task to start. Preconditio
 
 This is very useful when you only want a task to run on a specific window/application.
 
-To know the exact name of the active window and processes (or application in Mac), use this button ![task_expand_shrink](https://raw.githubusercontent.com/repeats/Repeat/master/wiki//log_active_window_toggle.PNG). Once you've clicked the button, the active window name and active process name will be logged. You can then copy these names to set the precondition section. Note that not all characters are printable on the web page, so if you have special characters in your window name a simple copy paste may not work.
+To know the exact name of the active window and processes (or application in Mac), use this button ![task_expand_shrink](https://raw.githubusercontent.com/repeats/Repeat/master/wiki//log_active_window_toggle.PNG). Once you've clicked the button, the active window name and active process name will be logged. You can then copy these names to set the precondition section. Note that not all characters are printable on the web page, so if you have special characters in your window name a simple copy paste may not work. In this case, we should just copy the unique part of the window name that doesn't have any special characters to use as preconditions.
 
 
 Key chain
