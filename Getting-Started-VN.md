@@ -82,6 +82,14 @@ Các phương thức kích hoạt task <a name="task_activation"></a>
 
 Có nhiều phương thức để kích hoạt task, và mỗi task có thể có nhiều phương thức để kích hoạt. Mỗi phương thức kích hoạt có điểm mạnh và bất lợi riêng của nó. Vì vậy, chúng ta cần chọn các phương thức kích hoạt cho các task sao cho các task có thể hoạt động và kết hợp với nhau một cách tốt nhất.
 
+Preconditions
+-------------
+Đây là những điều kiện cần thiết để chạy task. Những điều kiện này luôn được kiểm tra đầu tiên, và nếu không đủ điều kiện thì task sẽ không chạy (dù cho những phương thức kích hoạt khác đang được kích hoạt).
+
+Những điều kiện này có thể được sử dụng để giới hạn chỉ chạy task trên một số chương trình nhất định.
+
+Để biết chính xác tên của chương trình/cửa sổ đang chạy, sử dụng nút này ![task_expand_shrink](https://raw.githubusercontent.com/repeats/Repeat/master/wiki//log_active_window_toggle.PNG). Sau khi bấm vào nút, tên của chương trình/cửa sổ đang chạy sẽ được hiển thị ở vùng log. Bạn có thể copy chúng vào phần preconditions để giới hạn khu vực hoạt động của task. Lưu ý là một số chương trình có tên bao gồm các ký tự đặc biệt thì tên có thể không hiển thị đúng trên trang web cho nên copy nguyên tên chương trình có khi sẽ không đúng. Trong trường hợp này, cách tốt hơn là chỉ copy một vần nhỏ (nhưng mà không trùng lặp) của tên chương trình.
+
 Key chain
 ---------
 
