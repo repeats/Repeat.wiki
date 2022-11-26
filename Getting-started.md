@@ -76,6 +76,8 @@ A task can be invoked directly by selecting the run button ![run_task_button](ht
 Finally, the task activation can be configured by clicking the "Activation" column of the task row. See the [Task Activation](#task_activation) section for more details.
 ![add_task](https://raw.githubusercontent.com/repeats/Repeat/master/wiki/activation_column.PNG)
 
+If you need more space to see the task list, click the "expand/shrink" button ![task_expand_shrink](https://raw.githubusercontent.com/repeats/Repeat/master/wiki//task_section_expand_shrink.PNG)
+
 Task activation <a name="task_activation"></a>
 ==============================================
 
